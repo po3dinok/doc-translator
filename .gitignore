@@ -1,0 +1,39 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+ENV/
+
+# Build
+build/
+dist/
+*.spec
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary
+temp/
+temp_test/
+autosaves/
+outputs/
+uploads/
+
+# Large files
+*.pth
+*.pt
+*.onnx
+*.h5
+*.pkl
